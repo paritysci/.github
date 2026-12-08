@@ -1,6 +1,6 @@
 # Parity
 
-**In silico speed. In vitro truth.**
+**Open access to design. Validated in a real lab.**
 
 Unified scientific computation and programmable wet-lab infrastructure — built for researchers, computational biologists, and AI agents.
 
